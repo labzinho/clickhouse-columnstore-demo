@@ -13,7 +13,7 @@ Ao final deste laboratório você terá visto, no sistema de arquivos:
 3. A **compressão** acontecendo coluna a coluna, com taxas muito diferentes entre elas;
 4. Uma consulta lendo do disco **apenas as colunas de que precisa**.
 
-> Se você fez o laboratório [mysql-rowstore-demo](https://github.com/infobarbosa/mysql-rowstore-demo), compare: lá os campos de **um mesmo registro** apareciam lado a lado no arquivo `.ibd`. Aqui será o oposto.
+> Se você fez o laboratório [mysql-rowstore-demo](https://github.com/labzinho/mysql-rowstore-demo), compare: lá os campos de **um mesmo registro** apareciam lado a lado no arquivo `.ibd`. Aqui será o oposto.
 
 ## Ambiente
 Este laboratório é executado em uma instância **AWS EC2** (`t3.medium`) provisionada automaticamente via **AWS CloudShell**.<br>
@@ -33,7 +33,7 @@ A instância executa um container Docker com o **code-server** (Visual Studio Co
 ### Passo 2: Executar o script de provisionamento
 No terminal do CloudShell, execute:
 ```
-curl -sS https://raw.githubusercontent.com/infobarbosa/clickhouse-columnstore-demo/main/launch-lab.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/clickhouse-columnstore-demo/main/launch-lab.sh | bash
 ```
 
 O script realizará de forma automatizada:
@@ -915,14 +915,14 @@ Fora do horário de aula, é possível executar o mesmo ambiente em qualquer má
 Baixe o `compose.yaml` deste repositório e inicialize o container:
 ```
 mkdir -p clickhouse-lab && cd clickhouse-lab
-curl -sSLO https://raw.githubusercontent.com/infobarbosa/clickhouse-columnstore-demo/main/compose.yaml
+curl -sSLO https://raw.githubusercontent.com/labzinho/clickhouse-columnstore-demo/main/compose.yaml
 docker compose up -d
 
 ```
 
 Ou, sem o `compose.yaml`:
 ```
-docker run -d --name clickhouse-lab -p 8080:8080 ghcr.io/infobarbosa/clickhouse-lab-docker-image:latest
+docker run -d --name clickhouse-lab -p 8080:8080 ghcr.io/labzinho/clickhouse-lab-docker-image:latest
 
 ```
 
